@@ -35,7 +35,7 @@
   "dependencies": {
     "@oneidentity/zstd-js": "^1.0.3",
     "@types/cors": "^2.8.19",
-    "@zenfs/core": "^2.3.3",
+    "@zenfs/core": "^3.0.0",
     "@zenfs/dom": "^1.1.8",
     "alea": "^1.0.1",
     "buffer": "^6.0.3",
